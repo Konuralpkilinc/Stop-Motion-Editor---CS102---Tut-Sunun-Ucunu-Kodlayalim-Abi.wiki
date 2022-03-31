@@ -1,3 +1,5 @@
+Emir Tuğlu's Personal Logs
+
 Feb 14-21: 
 -We discussed project requirements.
 -We determined which libraries to use in our project.
