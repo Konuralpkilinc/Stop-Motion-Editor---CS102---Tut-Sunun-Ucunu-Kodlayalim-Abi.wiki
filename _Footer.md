@@ -1,24 +1,24 @@
 Emir Tuğlu's Personal Logs
 
-Feb 14-21: 
+Feb 14-20: 
 -We discussed project requirements.
 -We determined which libraries to use in our project.
 
-Feb 21-28:
+Feb 21-27:
 -I worked on preparing the first draft of requirements report.
 
-Feb 28 - Mar 7:
+Feb 28 - Mar 6:
 -I worked on preparing the second draft of requirements report.
 
-Mar 7-14:
+Mar 7-13:
 -I am assigned to prepare the database and connect it to our program.
 -We decided to use SQLite in our project.
 -I started to learn SQL.
 
-Mar 14-21:
+Mar 14-20:
 -I studied normal forms and relational databases.
 
-Mar 21-28:
+Mar 21-27:
 -I studied the serialization of objects to database.
 -I designed and created the database (with some missing tables) with SQLite.
 -I implemented some methods which enable our program to interact with the database.
