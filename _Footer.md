@@ -23,3 +23,7 @@ Mar 21-28:
 -I designed and created the database (with some missing tables) with SQLite.
 -I implemented some methods which enable our program to interact with the database.
 -I made my first commit to our GitHub repository.
+
+Mar 28 - Apr 3:
+-I implemented some more methods to Database class.
+-I did some revisions in Database class as well as other classes.
