@@ -47,5 +47,5 @@ Apr 18-24:
 
 
 Apr 25 - May 1:
-- I spent long hours to solve the problem (I installed NetBeans set up the project there, installed JavaFX jars for VSC, downgrading JDK to the versions which include JavaFX and many more things...) but I couldn't come up with a solution.
+- I spent long hours to solve the problem (installing NetBeans setting up the project there, modifying system environmental variables, downgrading JDK to the versions which include JavaFX and many more things...) but I couldn't come up with a solution.
 - After wasting long hours, I realized that the problem was our repository doesn't include files other than java classes (such as XML, fxml, pom files which are created automatically in a JavaFX project) I asked Yiğit who wrote JavaFX codes to upload these files to our repository. We worked together to upload them to GitHub but this time we had problems committing and merging these files. For now, we still haven't solved the problem.
