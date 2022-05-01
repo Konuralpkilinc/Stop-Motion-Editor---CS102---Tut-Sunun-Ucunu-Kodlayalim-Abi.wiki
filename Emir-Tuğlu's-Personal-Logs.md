@@ -1,48 +1,49 @@
 Feb 14-20: 
--We discussed project requirements. 
--We determined which libraries to use in our project.
+- We discussed project requirements. 
+- We determined which libraries to use in our project.
 
 
 Feb 21-27: 
--I worked on preparing the first draft of requirements report.
+- I worked on preparing the first draft of requirements report.
 
 
 Feb 28 - Mar 6: 
--I worked on preparing the second draft of requirements report.
+- I worked on preparing the second draft of requirements report.
 
 
 Mar 7-13: 
--I am assigned to prepare the database and connect it to our program. 
+- I am assigned to prepare the database and connect it to our program. 
 -We decided to use SQLite in our project. 
--I started to learn SQL.
+- I started to learn SQL.
 
 
 Mar 14-20: 
--I studied relational databases and normal forms.
+- I studied relational databases and normal forms.
 
 
 Mar 21-27: 
--I studied the serialization of objects to database. 
--I designed and created the database with SQLite. 
--I implemented some methods which enable our program to interact with the database. 
--I made my first commit to our GitHub repository.
+- I studied the serialization of objects to database. 
+- I designed and created the database with SQLite. 
+- I implemented some methods which enable our program to interact with the database. 
+- I made my first commit to our GitHub repository.
 
 
 Mar 28 - Apr 3: 
--I implemented some more methods to the Database class. 
--I did some revisions in Database class as well as other classes.
+- I implemented some more methods to the Database class. 
+- I did some revisions in Database class as well as other classes.
 
 
 Apr 4-10: 
--I learned that classes which have non-serializable data fields cannot be serialized directly. Since we were planning to serialize our EditableImage class (has non-serializable data fields)  objects into the database, I started to research how to solve this problem.
+- I learned that classes which have non-serializable data fields cannot be serialized directly. Since we were planning to serialize our EditableImage class (has non-serializable data fields)  objects into the database, I started to research how to solve this problem.
 
 
-Apr 11-17: This week I was too busy with other courses' assignments. I didn't work on the project.
+Apr 11-17: 
+- This week I was too busy with other courses' assignments. I didn't work on the project.
 
 
 Apr 18-24: 
--While looking for solutions to serialization problem, I learnt that classes which extends a non-serializable class (like our EditableImage clas) also cannot be serialized. Nevertheless, I kept researching and found this solution. https://www.javacodegeeks.com/2014/02/serializing-java-objects-with-non-serializable-attributes.html
--I applied this technique to serialize but when I tried to test it, I faced an error while instantiating an EditableImage object (which is a JavaFX class) and couldn't run the code. (Error: JavaFX runtime components are missing, and are required to run this application)
+- While looking for solutions to serialization problem, I learnt that classes which extends a non-serializable class (like our EditableImage clas) also cannot be serialized. Nevertheless, I kept researching and found this solution. https://www.javacodegeeks.com/2014/02/serializing-java-objects-with-non-serializable-attributes.html
+- I applied this technique to serialize but when I tried to test it, I faced an error while instantiating an EditableImage object (which is a JavaFX class) and couldn't run the code. (Error: JavaFX runtime components are missing, and are required to run this application)
 
 
 Apr 25 - May 1:
