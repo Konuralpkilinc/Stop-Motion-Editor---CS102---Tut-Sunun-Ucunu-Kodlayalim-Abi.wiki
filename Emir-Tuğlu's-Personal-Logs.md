@@ -42,7 +42,7 @@ Apr 11-17:
 
 
 Apr 18-24: 
-- While looking for solutions to serialization problem, I learnt that classes which extends a non-serializable class (like our EditableImage clas) also cannot be serialized. Nevertheless, I kept researching and found this solution. https://www.javacodegeeks.com/2014/02/serializing-java-objects-with-non-serializable-attributes.html
+- While looking for solutions to serialization problem, I learnt that classes which extends a non-serializable class (like our EditableImage class) also cannot be serialized. Nevertheless, I kept researching and found this solution. https://www.javacodegeeks.com/2014/02/serializing-java-objects-with-non-serializable-attributes.html
 - I applied this technique to serialize but when I tried to test it, I faced an error while instantiating an EditableImage object (which is a JavaFX class) and couldn't run the code. (Error: JavaFX runtime components are missing, and are required to run this application)
 
 
