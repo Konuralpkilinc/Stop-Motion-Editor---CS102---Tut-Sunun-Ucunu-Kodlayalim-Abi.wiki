@@ -10,7 +10,7 @@
 
 **Mar 21 - Mar 27:** I've completed the work on drawing gui plans of the program.
 
-**Mar 28 - Apr 3:** I've started to implement our gui using the *NetBeans IDE*. Alas, I've a huge problem concerning the gui: To ease the burden of designing I happened to set the frames' size to 1/3 of a 1920x1080 screen, resulting in all the components to shift place when the frame is resized to 1920x1080.
+**Mar 28 - Apr 3:** I've started to implement our gui using the *NetBeans IDE*. Alas, I've a huge problem concerning the gui: To ease the burden of designing I happened to set the frames' size to 1/9 of a 1920x1080 screen, resulting in all the components to shift place when the frame is resized to 1920x1080.
 
 **Apr 4 - Mar 10:** We've discussed the mentioned problem on the last week as a group and decided to fix the size of the frame to a dimension.
 
