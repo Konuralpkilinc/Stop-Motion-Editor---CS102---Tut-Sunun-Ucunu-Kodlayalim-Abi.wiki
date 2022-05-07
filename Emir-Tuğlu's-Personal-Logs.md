@@ -49,3 +49,10 @@ Apr 18-24:
 Apr 25 - May 1:
 - I spent long hours to solve the problem (installing NetBeans setting up the project there, modifying system environmental variables, downgrading JDK to the versions which include JavaFX and many more things...) but I couldn't come up with a solution.
 - After wasting long hours, I realized that the problem was our repository doesn't include files other than java classes (such as XML, fxml, pom files which are created automatically in a JavaFX project) I asked Yiğit who wrote JavaFX codes to upload these files to our repository. We worked together to upload them to GitHub but this time we had problems committing and merging these files. For now, we still haven't solved the problem.
+
+May 2 - 8:
+- I managed to run JavaFX classes after trying a combination of things listed above.
+- I transformed our repository to a JavaFX project to avoid my teammates to face the same problem.
+- I tried custom serialization to serialize EditableImage class. Fail. 
+- I tried Gson and FxGson libraries to serialize. Fail.
+- I tried Jackson library to serialize. Fail. I noticed that the problem is EditableImage class extends ImageView which is a GUI component. That's why it cannot be serialized. I decided to change our database to store data fields of EditableImage class rather than serializing it.
