@@ -58,3 +58,7 @@ May 2 - 8:
 - I tried Jackson library to serialize. Fail. I noticed that the problem is EditableImage class extends ImageView which is a GUI component. That's why it cannot be serialized. I decided to change our database to store data fields of EditableImage class rather than serializing it.
 - I added several methods which pull data from database to the Database class.
 - I added serialization/deserialization methods of Polyline objects using the Gson library. 
+
+May 9-11:
+- Last revisions on Database and Database class
+- Working on integration of our classes
