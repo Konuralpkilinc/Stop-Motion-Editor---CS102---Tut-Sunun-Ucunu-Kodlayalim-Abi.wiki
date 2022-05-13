@@ -10,6 +10,7 @@
 * Apr 18 - 24 : Learned how to use JFileChooser, FileChooser class.
 * Apr 25 - May 1: Coded getting input from local using both JFileChooser and FileChooser.
 * May 2 - 8: Started to integrate getting input code with my friends'.
+* May 9 - 13: Implemented more codes about file input with more classes like Directory Chooser. Helped my friends with some methods and prepared our UML. 
 
 
 
