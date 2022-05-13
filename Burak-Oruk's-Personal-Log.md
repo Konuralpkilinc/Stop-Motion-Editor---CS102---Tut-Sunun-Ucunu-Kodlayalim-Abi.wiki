@@ -12,7 +12,7 @@
 
 **Mar 28 - Apr 3:** I've started to implement our gui using the *NetBeans IDE*. Alas, I've a huge problem concerning the gui: To ease the burden of designing I happened to set the frames' size to 1/9 of a 1920x1080 screen, resulting in all the components to shift place when the frame is resized to 1920x1080.
 
-**Apr 4 - Mar 10:** We've discussed the mentioned problem on the last week as a group and decided to fix the size of the frame to a dimension.
+**Apr 4 - Mar 10:** We've discussed the mentioned problem on the last week as a group and decided to fix the size of the frame to a dimension. I've written some parts of the Design Report v1 and v2.
 
 **Apr 11 - Apr 17:** I've done implementing some minor screens' frontend for the program, such as log-in screen and registration screen. I've started to write down a class which will help with the main menu implementation.
 
